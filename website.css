@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: black;
+  color: white;
+}
+
+.header {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: black;
+  border-bottom: 1px solid #222;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+}
+
+.youtube-icon {
+  color: #ff0000;
+  font-size: 28px;
+}
+
+.logo-text {
+  color: white;
+  font-size: 22px;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.center input {
+  width: 400px;
+  padding: 6px 10px;
+  background: black;
+  border: 1px solid #333;
+  color: white;
+  border-radius: 2px;
+}
+
+.center button {
+  padding: 6px 10px;
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  margin-top: 56px;
+}
+
+
+.sidebar {
+  width: 220px;
+  background: black;
+  padding: 10px;
+  height: calc(100vh - 56px);
+  position: fixed;
+  top: 56px;
+  left: 0;
+  overflow-y: auto;
+  position: fixed;
+}
+
+.nav-item,
+.drop-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-item:hover,
+.drop-btn:hover {
+  background: #272727;
+}
+
+.sidebar-item .dropdown-menu {
+  display: none;
+  flex-direction: column;
+  padding-left: 30px;
+}
+
+.sidebar-item:hover .dropdown-menu {
+  display: flex;
+}
+
+.arrow {
+  margin-left: auto;
+  font-size: 12px;
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  margin-left: 220px;
+  
+}
+
+.chips {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.chip {
+  padding: 8px 14px;
+  background: #282828;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.chip.active {
+  background: white;
+  color: black;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+
+}
+
+.video-card h4 {
+  margin: 8px 0 4px;
+  font-size: 14px;
+}
+
+.video-card p {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.thumbnail {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.head{
+    margin: 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+}
